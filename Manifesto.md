@@ -1,1 +1,3 @@
-Test
+# Fallen Kingdom Manifesto
+
+For Fallen Kingdom, I wanted to make a quake level that felt like you were ascending more and more into danger. Growing up, the games I played a lot always had one person pulling off the unimaginable because they were the best at what they do, or they become the best at what they do. In Quake, you are already a killing machine, and I believe that levels designed with an ascension feeling in mind give players that feeling that they are a badass making their way to the end.
