@@ -8,3 +8,6 @@ Below is a picture of the 2D Top-Down of the first level of the map. To quote th
 # 4/27 Grey-box of Episode 1 Complete!
 The grey-boxing for the first episode of Fallen Kingdom is complete! If you have stuck with this project and the last. Grey boxing took a long time on Marma. I realized that grey boxing isn't meant to be perfect, you just need to have the layout of the map made with the grey boxing, After that is done then you can add the fine details!
 ![](https://i.imgur.com/IJNreZw.jpg)
+
+# 4/29 Greybox Walkthrough Video!
+If you would like to watch a video on the grey box walkthrough, you can find the video [here!](https://www.youtube.com/watch?v=qiK7PL3M5Vw&feature=youtu.be&ab_channel=SteveRamirez)
