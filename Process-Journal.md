@@ -14,3 +14,6 @@ If you would like to watch a video on the grey box walkthrough, you can find the
 
 # 4/31 Texturing Process Started
 I'm not sure how other people decide on texturing but the way I decide what textures to use is to pick a theme and design a building around that theme. So give some spoilers to Fallen Kingdom, the level you play in used to be a peaceful town till demons took over. The castle there once stood for good until they made it their own. With this in mind, I tried to find textures I think fit that narrative. In the pictures below I gave some examples of what textures I think fit. ![](https://i.imgur.com/S1v3WWa.jpg) ![](https://i.imgur.com/rRAZg20.jpg)
+
+# 5/2 Reducing Scope of Fallen Kingdom
+Initially, when I first designed Fallen Kingdom, I wanted there to be two levels the player can play through. Level 1 would have been a short introduction to the world and its monsters and level 2 was suppose to be the fight to the bosses room. Unfortunately, this bit was too much to chew. With an upcoming deadline, trying to make a meaningful experience would be impossible. Instead, I have opted to expand on the first level and offer more enemy encounters and places to explore.
