@@ -17,3 +17,6 @@ I'm not sure how other people decide on texturing but the way I decide what text
 
 # 5/2 Reducing Scope of Fallen Kingdom
 Initially, when I first designed Fallen Kingdom, I wanted there to be two levels the player can play through. Level 1 would have been a short introduction to the world and its monsters and level 2 was suppose to be the fight to the bosses room. Unfortunately, this bit was too much to chew. With an upcoming deadline, trying to make a meaningful experience would be impossible. Instead, I have opted to expand on the first level and offer more enemy encounters and places to explore.
+
+# 5/9 Entities now in Fallen Kingdom
+I have made a youtube update video on entities in Fallen Kingdom! There are more to come but here's an early look at some already in the game. https://youtu.be/bf7_-NdSkiA
