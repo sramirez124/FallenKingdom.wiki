@@ -20,3 +20,9 @@ Initially, when I first designed Fallen Kingdom, I wanted there to be two levels
 
 # 5/9 Entities now in Fallen Kingdom
 I have made a youtube update video on entities in Fallen Kingdom! There are more to come but here's an early look at some already in the game. https://youtu.be/bf7_-NdSkiA
+
+# 5/10 Play-testing
+Today was the start of play-testing. I had a few friends play the level and learned so much about what was missing. Sometimes as a developer you learn the level so well that you miss the issues it's facing, and I had many issues. To start, a big issue the level had was that you could not beat the level without knowing where all the secrets were. As a designer, I think everyone will understand what I am doing and would pick up on the clues on where the secrets are. Yet the first few to play-test didn't find a single one. This issue also let to a balancing of weapon placements, ammo, and health packs. The great thing about QA is that one issue fixed can lead to another oversight that you as the developer might have missed.
+
+# 5/11 Fallen Kingdom Release v1.0
+After yesterdays play-test and fixing all know bugs, texture and lighting issues, and any other problems. Fallen Kingdom is released! 
