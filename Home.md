@@ -1,6 +1,6 @@
-Welcome to the quakesingleplayermap wiki!
+Welcome to the Fallen Kingdom wiki!
 
-# quakesingleplayer
+# Fallen Kingdom
 quakesingleplayer is a singleplayer made using Trenchbroom. Below are links and descriptions of the project's file.
 
 ## Manifesto
