@@ -1,13 +1,13 @@
 Welcome to the Fallen Kingdom wiki!
 
 # Fallen Kingdom
-quakesingleplayer is a singleplayer made using Trenchbroom. Below are links and descriptions of the project's file.
+Fallen Kingdom is a single player quake map made using Trenchbroom. Below are links and descriptions of the project's file.
 
 ## Manifesto
-A [manifesto](https://github.com/sramirez124/quakesingleplayermap/wiki/Manifesto) with a deeper description of the map and why I am creating it.
+A [manifesto](https://github.com/sramirez124/Bad-Trip/wiki/Manifesto) with a deeper description of the map and why I am creating it.
 
 ## 2D Top-Down Map
-A [top down map](https://github.com/sramirez124/quakesingleplayermap/wiki/2D-Top-Down-Map) that shows the layout of the map from above
+A [top down map](https://github.com/sramirez124/Bad-Trip/wiki/2D-Top‐Down-Map) that shows the layout of the map from above
 
 ## Process Journal
-A [Process Journal](https://github.com/sramirez124/quakesingleplayermap/wiki/Process-Journal) with a diary-like update explaining my design process.
+A [Process Journal](https://github.com/sramirez124/Bad-Trip/wiki/Dev-Diary) with a diary-like update explaining my design process.
